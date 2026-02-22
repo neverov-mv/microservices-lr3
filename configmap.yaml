@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: lr3-app-config
+data:
+  DATA_PATH: "/data/message.txt"
+  PORT: "8000"
